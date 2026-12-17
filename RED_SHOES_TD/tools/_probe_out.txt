@@ -1,0 +1,10 @@
+prims=1 pts=6
+primtypes=Poly4
+vattrs=uv3
+pattrs=N3
+attrerr TypeError("'td.AttributeData' object is not iterable")
+dat rows=5
+index | vindex | uv(0) | uv(1) | uv(2)
+0 | 0 | 0.1 | 0.2 | 0.3
+glsl vdat=probe_glsl_vertex pdat=probe_glsl_pixel
+scriptTOP callbacks=probe_scr_callbacks

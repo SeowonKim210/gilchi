@@ -1,0 +1,37 @@
+"C:\Users\sw321\AppData\Local\Arduino15\packages\arduino\tools\avrdude\8.0.0-arduino1/bin/avrdude" "-CC:\Users\sw321\AppData\Local\Arduino15\packages\arduino\tools\avrdude\8.0.0-arduino1/etc/avrdude.conf" -v -V -patmega328p -carduino "-PCOM3" -b115200 -D "-Uflash:w:C:\Users\sw321\AppData\Local\arduino\sketches\6E84D18068FB4477C46E76324B30ACBA/red_shoes.ino.hex:i"
+Avrdude version 8.0-arduino.1
+Copyright see https://github.com/avrdudes/avrdude/blob/main/AUTHORS
+
+System wide configuration file is C:\Users\sw321\AppData\Local\Arduino15\packages\arduino\tools\avrdude\8.0.0-arduino1\etc\avrdude.conf
+
+Using port            : COM3
+Using programmer      : arduino
+Setting baud rate     : 115200
+AVR part              : ATmega328P
+Programming modes     : SPM, ISP, HVPP, debugWIRE
+Programmer type       : Arduino
+Description           : Arduino bootloader using STK500 v1 protocol
+
+Error: protocol expects OK byte 0x10 but got 0xfc
+HW Version            : 3
+FW Version            : 4.0
+
+AVR device initialized and ready to accept instructions
+Device signature = 1E 95 0F (ATmega328P, ATA6614Q, LGT8F328P)
+Reading 6344 bytes for flash from input file red_shoes.ino.hex
+in 1 section [0, 0x18c7]: 50 pages and 56 pad bytes
+Writing 6344 bytes to flash
+Writing | -------------------------------------------------- | 0% 5.01s
+Error: programmer is not responding
+Error: programmer is not responding
+Error: programmer is not responding
+Error: programmer is not responding
+Error: programmer is not responding
+ *** failed
+Error: unable to write flash (rc = -1)
+Error: programmer is not responding
+
+Avrdude done.  Thank you.
+Failed uploading: uploading error: exit status 1
+
+[exit 1]

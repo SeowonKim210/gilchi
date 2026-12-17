@@ -1,0 +1,48 @@
+15:29:32 RED SHOES arduino
+
+$ compile --fqbn arduino:avr:uno C:/Users/sw321/Desktop/RED_SHOES_TD/arduino/red_shoes
+스케치는 프로그램 저장 공간 6344 바이트(19%)를 사용. 최대 32256 바이트.
+전역 변수는 동적 메모리 267바이트(13%)를 사용, 1781바이트의 지역변수가 남음.  최대는 2048 바이트.
+
+[exit 0]
+COMPILE OK
+
+$ board list --format json
+{
+  "detected_ports": [
+    {
+      "port": {
+        "address": "COM1",
+        "label": "COM1",
+        "protocol": "serial",
+        "protocol_label": "Serial Port",
+        "properties": {}
+      }
+    },
+    {
+      "port": {
+        "address": "COM4",
+        "label": "COM4",
+        "protocol": "serial",
+        "protocol_label": "Serial Port (USB)",
+        "properties": {
+          "pid": "0x7523",
+          "serialNumber": "",
+          "vid": "0x1A86"
+        }
+      }
+    }
+  ]
+}
+
+[exit 0]
+PORT COM4
+
+$ compile --upload -p COM4 --fqbn arduino:avr:uno C:/Users/sw321/Desktop/RED_SHOES_TD/arduino/red_shoes
+스케치는 프로그램 저장 공간 6344 바이트(19%)를 사용. 최대 32256 바이트.
+전역 변수는 동적 메모리 267바이트(13%)를 사용, 1781바이트의 지역변수가 남음.  최대는 2048 바이트.
+
+[exit 0]
+UPLOADED WITH arduino:avr:uno
+UPLOAD OK
+CONNECTED COM4
