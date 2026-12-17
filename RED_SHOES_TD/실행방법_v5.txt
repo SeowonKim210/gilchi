@@ -1,0 +1,25 @@
+RED SHOES v5 실행 방법 (2026-11-29)
+
+[처음 한 번: 새 버전 만들기]
+1. 이 압축파일을 바탕화면 RED_SHOES_TD 폴더에 풀기 (같은 이름 파일은 '덮어쓰기')
+2. TouchDesigner 실행 → 빈 화면에서 Alt+T (Textport 창)
+3. 아래 한 줄을 붙여넣고 Enter
+   exec(open(r'C:/Users/sw321/Desktop/RED_SHOES_TD/tools/build_all.py',encoding='utf-8').read())
+4. 1~2분 뒤 'BUILD ALL OK' 가 나오면 끝. RED_SHOES_TD_v5.toe 로 저장됨
+
+[다음부터]
+- RED_SHOES_TD_v5.toe 를 더블클릭해서 열면 바로 실행
+- 전체화면 출력: w 키 (Esc 로 닫기)
+- 키보드: space = 사람이 서 있는 것처럼(시연용, 다시 누르면 해제) · a/d 누르고 있기 = 왼발/오른발 이탈
+          n = 다음 장면 · i = 처음(대기)으로 · b = 웹캠 배경 다시 찍기(발판에 아무도 없을 때) · g = 디버그 표시
+
+[아두이노 (내일)]
+- 왼발 진동 D9, 오른발 진동 D10, LED D6, GND 공통
+- 양발 버전 펌웨어(arduino/red_shoes)는 다시 업로드가 필요함 → PC 켜고 말해주면 원격으로 올려줌
+- TouchDesigner: RED_SHOES 파라미터에서 Serialport = COM4, Serialactive 켜기
+
+[바뀐 점]
+- 건물: 포인트 클라우드 / 이동 동선: 피드백 잔상 / 색: 키아트 팔레트 + 노란 길
+- 동화풍: 남색 밤하늘·별, 루비빛 구두, 금가루, 노란 벽돌길
+- 글꼴: 고운바탕(fonts/GowunBatang, SIL OFL) / 배경음악: 오리지널 동화풍 4곡(audio/bgm_*.wav, 이전 곡은 audio/_old)
+- 텍스트 최소화: 대기 안내 1줄, 3막 마지막 2문장, 출처
